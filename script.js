@@ -12,7 +12,7 @@ const API_KEY = "9cca8c43a455c5087bade2edc9f8913d";
 const API_BASE = "https://api.openweathermap.org/data/2.5";
 // API KEY dành cho Gemini AI
 
-const GEMINI_API_KEY = "AQ.Ab8RN6LVPHvpMhhL3h4GT630-xAiKC4cCEN8HOcjGzAlpvM8XQ";
+const GEMINI_API_KEY = "AQ.Ab8RN6IC1HBITaWOMeWYHr20ee6SVJSrit6Ge1HhNJ6z0X4cdQ";
 
 const $ = id => document.getElementById(id);
 
